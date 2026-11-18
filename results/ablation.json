@@ -1,0 +1,34 @@
+{
+  "table": {
+    "features": 9,
+    "pr_auc": 0.0333,
+    "precision_at_capacity": 0.0867,
+    "recall_at_capacity": 0.0114
+  },
+  "table_no_format": {
+    "features": 8,
+    "pr_auc": 0.0032,
+    "precision_at_capacity": 0.0,
+    "recall_at_capacity": 0.0
+  },
+  "table_graph": {
+    "features": 27,
+    "pr_auc": 0.1713,
+    "precision_at_capacity": 0.5733,
+    "recall_at_capacity": 0.0752
+  },
+  "table_graph_no_format": {
+    "features": 26,
+    "pr_auc": 0.0277,
+    "precision_at_capacity": 0.3067,
+    "recall_at_capacity": 0.0402
+  },
+  "graph_lift_with_format": {
+    "pr_auc_ratio": 5.14,
+    "precision_at_capacity_points": 0.4866
+  },
+  "graph_lift_no_format": {
+    "pr_auc_ratio": 8.66,
+    "precision_at_capacity_points": 0.3067
+  }
+}

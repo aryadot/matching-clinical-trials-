@@ -1,0 +1,10 @@
+feature,gain
+payment_format_code,0.6242945
+self_transfer,0.16464788
+currency_mismatch,0.054030236
+log_amount,0.052337196
+weekday,0.038916603
+same_bank,0.027602687
+hour,0.02079341
+round_100,0.01737743
+round_1000,0.0

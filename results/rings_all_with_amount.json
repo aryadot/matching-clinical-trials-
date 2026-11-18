@@ -1,0 +1,45 @@
+{
+  "flagged_tx": 1635,
+  "precision_any_laundering": 0.2086,
+  "cycle_tx_total": 243,
+  "cycle_tx_found": 182,
+  "recall_on_cycle_pattern": 0.749,
+  "flagged_laundering_by_pattern": {
+    "CYCLE": 182,
+    "None": 27,
+    "STACK": 25,
+    "GATHER-SCATTER": 25,
+    "SCATTER-GATHER": 23,
+    "RANDOM": 17,
+    "FAN-OUT": 16,
+    "BIPARTITE": 14,
+    "FAN-IN": 12
+  },
+  "cycle_attempts": 54,
+  "cycle_attempts_detectable": 40,
+  "detectable_ceiling": 0.7407,
+  "attempts_found_whole": 39,
+  "recall_whole_vs_all_attempts": 0.7222,
+  "recall_whole_vs_detectable": 0.975,
+  "split": "all",
+  "amount_filter": [
+    0.85,
+    1.25
+  ],
+  "rings_found": 896,
+  "seconds": 227.8,
+  "window_days": 10,
+  "max_hops": 12,
+  "ring_length_counts": {
+    "10": 4,
+    "11": 2,
+    "12": 1,
+    "2": 844,
+    "3": 29,
+    "4": 10,
+    "5": 3,
+    "6": 1,
+    "7": 1,
+    "8": 1
+  }
+}

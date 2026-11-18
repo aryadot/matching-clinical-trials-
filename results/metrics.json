@@ -1,0 +1,127 @@
+{
+  "table": {
+    "pr_auc": 0.0333,
+    "capacity": {
+      "alerts_per_day": 50,
+      "alerts": 150,
+      "precision": 0.0867,
+      "recall": 0.0114
+    },
+    "recall_by_pattern_at_capacity": {
+      "UNLABELED": {
+        "n": 459,
+        "recall": 0.0022
+      },
+      "GATHER-SCATTER": {
+        "n": 147,
+        "recall": 0.0136
+      },
+      "SCATTER-GATHER": {
+        "n": 123,
+        "recall": 0.0163
+      },
+      "STACK": {
+        "n": 107,
+        "recall": 0.0093
+      },
+      "FAN-OUT": {
+        "n": 74,
+        "recall": 0.0405
+      },
+      "FAN-IN": {
+        "n": 71,
+        "recall": 0.0
+      },
+      "CYCLE": {
+        "n": 65,
+        "recall": 0.0
+      },
+      "BIPARTITE": {
+        "n": 52,
+        "recall": 0.0577
+      },
+      "RANDOM": {
+        "n": 45,
+        "recall": 0.0222
+      }
+    },
+    "cost_threshold": {
+      "threshold": 0.9264785051345825,
+      "alerts": 15542,
+      "precision": 0.0293,
+      "recall": 0.399,
+      "total_cost": 49892.0
+    },
+    "cases_at_capacity": {
+      "alerts": 150,
+      "cases": 135,
+      "alerts_per_case": 1.11,
+      "laundering_attempts_in_test": 183,
+      "attempts_with_at_least_one_alert": 12,
+      "case_level_recall": 0.0656
+    }
+  },
+  "table_graph": {
+    "pr_auc": 0.1713,
+    "capacity": {
+      "alerts_per_day": 50,
+      "alerts": 150,
+      "precision": 0.5733,
+      "recall": 0.0752
+    },
+    "recall_by_pattern_at_capacity": {
+      "UNLABELED": {
+        "n": 459,
+        "recall": 0.0044
+      },
+      "GATHER-SCATTER": {
+        "n": 147,
+        "recall": 0.1293
+      },
+      "SCATTER-GATHER": {
+        "n": 123,
+        "recall": 0.1545
+      },
+      "STACK": {
+        "n": 107,
+        "recall": 0.0935
+      },
+      "FAN-OUT": {
+        "n": 74,
+        "recall": 0.1081
+      },
+      "FAN-IN": {
+        "n": 71,
+        "recall": 0.2817
+      },
+      "CYCLE": {
+        "n": 65,
+        "recall": 0.0769
+      },
+      "BIPARTITE": {
+        "n": 52,
+        "recall": 0.0192
+      },
+      "RANDOM": {
+        "n": 45,
+        "recall": 0.0444
+      }
+    },
+    "cost_threshold": {
+      "threshold": 0.31434408073138825,
+      "alerts": 11974,
+      "precision": 0.0558,
+      "recall": 0.5844,
+      "total_cost": 35724.0
+    },
+    "cases_at_capacity": {
+      "alerts": 150,
+      "cases": 104,
+      "alerts_per_case": 1.44,
+      "laundering_attempts_in_test": 183,
+      "attempts_with_at_least_one_alert": 50,
+      "case_level_recall": 0.2732
+    }
+  },
+  "test_laundering_rate": 0.00113
+}

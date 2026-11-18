@@ -1,0 +1,21 @@
+{
+  "split": "test",
+  "accounts": 356263,
+  "candidates_in_and_out": 99654,
+  "involved_rate_among_candidates": 0.0101,
+  "betweenness": {
+    "p@50": 0.1,
+    "p@100": 0.08,
+    "p@500": 0.03,
+    "p@1000": 0.022,
+    "high_volume_false_alarms_in_top100": 60
+  },
+  "pass_through": {
+    "p@50": 0.06,
+    "p@100": 0.08,
+    "p@500": 0.076,
+    "p@1000": 0.077,
+    "high_volume_false_alarms_in_top100": 26
+  },
+  "high_volume_cutoff_tx": 29.0
+}

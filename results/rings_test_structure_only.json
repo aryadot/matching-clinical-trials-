@@ -1,0 +1,29 @@
+{
+  "flagged_tx": 581,
+  "precision_any_laundering": 0.0929,
+  "cycle_tx_total": 65,
+  "cycle_tx_found": 5,
+  "recall_on_cycle_pattern": 0.0769,
+  "flagged_laundering_by_pattern": {
+    "GATHER-SCATTER": 9,
+    "None": 9,
+    "RANDOM": 7,
+    "SCATTER-GATHER": 7,
+    "BIPARTITE": 5,
+    "CYCLE": 5,
+    "STACK": 4,
+    "FAN-IN": 4,
+    "FAN-OUT": 4
+  },
+  "split": "test",
+  "amount_filter": null,
+  "rings_found": 348,
+  "seconds": 8.0,
+  "window_days": 10,
+  "max_hops": 8,
+  "ring_length_counts": {
+    "2": 342,
+    "3": 5,
+    "4": 1
+  }
+}
